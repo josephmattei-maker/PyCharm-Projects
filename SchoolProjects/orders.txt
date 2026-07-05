@@ -1,0 +1,51 @@
+customer: Mario
+size: large
+crust: thin
+toppings: pepperoni, mushrooms, olives
+drink: soda
+
+customer: Luigi
+size: medium
+crust: stuffed
+toppings: sausage, peppers, onions
+drink: water
+
+customer: Peach
+size: small
+crust: regular
+toppings: cheese, basil
+drink: lemonade
+
+customer: Bowser
+size: large
+crust: thick
+toppings: pepperoni, sausage, bacon, onions
+drink: soda
+
+customer: Toad
+size: medium
+crust: thin
+toppings: mushrooms, peppers, spinach
+drink: juice
+
+customer: Daisy
+size: small
+crust: stuffed
+toppings: cheese, tomatoes, basil
+drink: water
+
+customer: Wario
+size: large
+crust: thick
+toppings: pepperoni, bacon, jalapenos, onions
+drink: soda
+
+customer: Yoshi
+size: medium
+crust: regular
+toppings: peppers, mushrooms, olives, spinach
+drink: lemonade
+
+
+
+
